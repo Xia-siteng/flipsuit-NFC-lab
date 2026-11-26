@@ -1,0 +1,7 @@
+  i have already find that other samsung phone can not illuminate the flipcard
+
+
+
+  next step:
+
+  i will try Investigate the NFC operating principle and test the card using a PN532 module controlled by a Raspberry Pi Zero 2 W.
