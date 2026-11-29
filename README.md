@@ -6,4 +6,4 @@ finished stage 1 in 29/Nov/26
 
 successfully install the OS lite on raspstrawberry zero 2w
 
-and create nomal user , established SSH connection ![Raspberry Pi Setup](IMG_4937.HEIC,IMG_4938.HEIC,IMG_4939.HEIC)
+and create nomal user , established SSH connection ![Raspberry Pi Setup](IMG_4937.HEIC)
