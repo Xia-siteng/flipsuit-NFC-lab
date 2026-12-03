@@ -27,3 +27,20 @@ or more simply explain is "it wants to decide precisely when the PN532 is select
 
 communicate perfectly!!!<img width="279" height="39" alt="image" src="https://github.com/user-attachments/assets/125127c5-b35b-47bf-b57f-ef64aa633470" />
 
+
+
+ Instance failure not represent all fail , it will illuminate some day
+✅ Built a working NFC reader from scratch.
+
+
+
+✅ Established SPI communication.
+
+
+
+✅ Successfully read an NFC card wirelessly.
+
+
+
+❌ Samsung Flipsuit Card illumination remains unsolved.
+
