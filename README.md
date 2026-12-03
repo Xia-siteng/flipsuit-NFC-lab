@@ -25,3 +25,5 @@ but in adafruit python lib , it mimic this two pins to GPIO5, discrbed  the Gene
 
 or more simply explain is "it wants to decide precisely when the PN532 is selected and deselected, rather than relying on Linux's automatic SPI chip selection"
 
+communicate perfectly!!!<img width="279" height="39" alt="image" src="https://github.com/user-attachments/assets/125127c5-b35b-47bf-b57f-ef64aa633470" />
+
