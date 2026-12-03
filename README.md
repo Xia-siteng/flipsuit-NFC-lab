@@ -10,3 +10,12 @@ and create nomal user , established SSH connection ![Raspberry Pi Setup](IMG_493
 
 solder the male pin <img width="821" height="1084" alt="image" src="https://github.com/user-attachments/assets/2fae85bc-b175-43b0-8b39-551b3397d5e2" />
 
+##stage 2 -- connect pn532
+
+<img width="1076" height="827" alt="image" src="https://github.com/user-attachments/assets/13b3fae3-11cf-46e6-bf5d-189b2ff3e852" />
+
+<img width="1447" height="1081" alt="image" src="https://github.com/user-attachments/assets/a59eefd7-3cd2-4444-ab05-4bd5480f5d53" />
+
+
+
+
