@@ -16,6 +16,11 @@ solder the male pin <img width="821" height="1084" alt="image" src="https://gith
 
 <img width="1447" height="1081" alt="image" src="https://github.com/user-attachments/assets/a59eefd7-3cd2-4444-ab05-4bd5480f5d53" />
 
+## Warning ##
 
+in pi's GPIO 8 (CE0 --chip enabled 0)and GPIO 7 (CE1 --chip enabled 1)
+
+these two pins is two interface in SPI protocal which is used to SS(chip select) 
+but in adafruit python lib , it mimic this two pins to GPIO5, discrbed  the General‑purpose I/O, the reason adafruit change the CE0 and CE1 is these two pins in linux kernal that cant program it , so you cant choose which time you can comminicate with the SPI device , so ada change it to make things flexiably
 
 
